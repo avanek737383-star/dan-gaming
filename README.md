@@ -56,3 +56,10 @@ shaders off, anisotropy 8, 120 FPS cap, texture groups capped
 - Pre-seeded config: Vulkan backend, Cubeb audio at 100%.
 - FAH gate watches Dolphin (`dolphin-emu`/`dolphin-emu-wrapper`/flatpak id) like Heroic/Rocket League/Cemu: folding pauses while gaming, resumes when all gaming processes quit.
 - Gate fix: real Cemu exe is Cemu_relwithdebinfo, now in watch set — FAH correctly yields during Cemu.
+
+## Cemu audio fix v1.2.1 (Dec 22, 2026)
+
+HP monitor has no speakers — audio goes through built-in analog /
+internal speaker (sink 60), never HDMI default. Cemu needed explicit
+`TVDevice`/`PadDevice` in settings.xml; empty fields meant no audio
+stream at all. See CEMU-AUDIO.md.

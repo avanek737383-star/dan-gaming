@@ -63,3 +63,15 @@ HP monitor has no speakers — audio goes through built-in analog /
 internal speaker (sink 60), never HDMI default. Cemu needed explicit
 `TVDevice`/`PadDevice` in settings.xml; empty fields meant no audio
 stream at all. See CEMU-AUDIO.md.
+
+## Wii NAND restore v1.2.2 (Dec 22, 2026)
+
+BootMii NAND backup found on both drives at
+`23. driveRootFilez/Wii Nand.bin` (553,649,152 bytes / 528 MiB,
+SHA-256 eb8a443e59cea762902268602f759550382ec9d01c791c0a5825ade6064e1a30,
+identical ONEFIVE/ONETB). Imported into Dolphin on Dan via
+Tools > Manage NAND > Import BootMii NAND Backup (Xvfb + openbox,
+D-Bus portal disabled so Qt file dialog maps). Empty Wii folder
+backed up first (Wii.bak-empty-20261222-213537). Result: Wii folder
+3.1 MB -> 377 MB, System Menu 4.3U loadable, channels + saves present
+(e.g. Brawl save RSBE). Staging copy deleted after import.

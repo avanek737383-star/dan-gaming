@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Dan gaming FAH gate (Dec 22, 2026). Andrew's flow, exactly:
-FAH folds in background -> gaming launches (Heroic/Rocket League/Cemu)
+FAH folds in background -> gaming launches (Heroic/Rocket League/Cemu/Dolphin)
 -> FAH pauses -> ALL gaming processes quit -> FAH resumes automatically.
 No manual toggles, no start/stop controls. Same gap-filler claim pattern
 as the Scam Defense Dashboard gate: only folding this gate paused is
@@ -22,9 +22,11 @@ OTHER_GATES = [
     os.path.expanduser("~/scam-defense-dashboard/data/fah-gate-state.json"),
     os.path.expanduser("~/ai-file-indexer/fah-gate-state.json"),
 ]
-GAMING_EXE = {"heroic", "heroic-run", "cemu", "cemu-wrapper",
+GAMING_EXE = {"heroic", "heroic-run", "cemu", "cemu-wrapper", "cemu_relwithdebinfo",
+              "dolphin-emu", "dolphin-emu-wrapper",
               "rocketleague.exe", "rocketleague"}
-FLATPAK_APPS = {"com.heroicgameslauncher.hgl", "info.cemu.cemu"}
+FLATPAK_APPS = {"com.heroicgameslauncher.hgl", "info.cemu.cemu",
+                "org.dolphinemu.dolphin-emu"}
 
 def log(*a): print("dan-gaming-fah-gate:", *a, flush=True)
 
@@ -89,7 +91,7 @@ def main():
     paused_by_us = load()  # survive watcher restart mid-game
     gaming = False
     quiet = 0
-    log("watching for Heroic/Rocket League/Cemu; FAH is gap-filler")
+    log("watching for Heroic/Rocket League/Cemu/Dolphin; FAH is gap-filler")
     while True:
         hit = gaming_running()
         if hit:

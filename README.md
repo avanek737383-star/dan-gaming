@@ -49,3 +49,10 @@ settings crank swap-thrashed the 12 GB box into a force-power:
 motion blur/DoF/AO/light shafts/lens flares/translucent arena
 shaders off, anisotropy 8, 120 FPS cap, texture groups capped
 1024. Full profile: ROCKET-LEAGUE-SETTINGS.md.
+
+## Dolphin (v1.2.0, Dec 22, 2026)
+- Dolphin Emulator flatpak `org.DolphinEmu.dolphin-emu` (system) on Dan; Desktop shortcut + GNOME dock favorite like Heroic/Cemu.
+- Game path streams from ONETB `/mnt/onetb/07. Wii ISOs` (16 Wii games; no copy to Dan). Flatpak override grants that folder read-only; sandbox already has `pulseaudio` socket + `devices=all` (audio/controller from first launch).
+- Pre-seeded config: Vulkan backend, Cubeb audio at 100%.
+- FAH gate watches Dolphin (`dolphin-emu`/`dolphin-emu-wrapper`/flatpak id) like Heroic/Rocket League/Cemu: folding pauses while gaming, resumes when all gaming processes quit.
+- Gate fix: real Cemu exe is Cemu_relwithdebinfo, now in watch set — FAH correctly yields during Cemu.

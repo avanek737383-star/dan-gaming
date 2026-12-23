@@ -16,7 +16,7 @@ Desktop shortcuts: Heroic + Cemu in ~/Desktop, app grid, and dock
 favorites. Rocket League installs through Heroic after Andrew signs
 into Epic himself (~20 GB, 444 GB free at setup).
 
-## Cemu Wii U library v1.1.0 (Dec 22, 2026)
+## Cemu Wii U library v1.1.1 (Dec 22, 2026)
 
 Games stream from ONETB (`/mnt/onetb/19. WiiU stuf/Cemu Library`, Cemu
 game path); Dan-local holds only mlc01, shader cache, config and keys.txt
@@ -31,6 +31,12 @@ access to the Library folder only.
   `MARIO KART 8 (US) (v64).wua` via Cemu Title Manager; save imported to
   mlc. Verified launching to the title screen (Ver. 4.1) streamed from
   ONETB, Vulkan on the GTX 1050.
-- Super Smash Bros Wii U .wua is incomplete (final 4.3 GB are zeros) and
-  does not parse; it needs a fresh copy. All other titles verified in the
-  Cemu game list (8 games, 2 updates, 2 DLCs in Title Manager).
+- Super Smash Bros. for Wii U: the broken .wua (final 4.3 GB were zeros)
+  was replaced Dec 22, 2026 evening with the good ONEFIVE copy
+  (14,363,867,696 bytes; SHA-256
+  049f362495ebeed58d896bd8d989a8d983b2612c67a3ac62e00182a1d163bb09,
+  matching on both sides). Cemu 2.6 on Dan mounted base v16 + update v304
+  + DLC v96 and loaded title 00050000-10144f00 (US), running over 70 s
+  under Xvfb with no crash; the screenshot was blank, so there is no visual
+  title-screen proof yet — Andrew's controller test is the verdict.
+- The Library now holds 9 titles streaming from ONETB.

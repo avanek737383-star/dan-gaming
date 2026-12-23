@@ -40,3 +40,12 @@ access to the Library folder only.
   under Xvfb with no crash; the screenshot was blank, so there is no visual
   title-screen proof yet — Andrew's controller test is the verdict.
 - The Library now holds 9 titles streaming from ONETB.
+
+## Rocket League settings profile v1.1.2 (Dec 22, 2026)
+
+Sane pre-launch profile in TASystemSettings.ini after a mid-game
+settings crank swap-thrashed the 12 GB box into a force-power:
+1080p fullscreen, FXAA (PostProcessAAType=3), shadows/bloom on,
+motion blur/DoF/AO/light shafts/lens flares/translucent arena
+shaders off, anisotropy 8, 120 FPS cap, texture groups capped
+1024. Full profile: ROCKET-LEAGUE-SETTINGS.md.

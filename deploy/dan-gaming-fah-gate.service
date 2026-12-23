@@ -1,0 +1,12 @@
+[Unit]
+Description=Dan gaming FAH gate (pause folding while Heroic/Rocket League/Cemu runs, resume when all quit)
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/avanek/dan-gaming/fah-gaming-gate.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

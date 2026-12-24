@@ -39,7 +39,15 @@ access to the Library folder only.
   + DLC v96 and loaded title 00050000-10144f00 (US), running over 70 s
   under Xvfb with no crash; the screenshot was blank, so there is no visual
   title-screen proof yet — Andrew's controller test is the verdict.
-- The Library now holds 9 titles streaming from ONETB.
+- The Library held 9 titles streaming from ONETB after Dec 22, 2026.
+- Captain Toad: Treasure Tracker (USA) (Rev 1) .wux added Dec 24, 2026
+  (v1.2.3) from Andrew's Mac Downloads — .wux needs no conversion, Cemu
+  reads it directly like the other six .wux titles. Copied hash-verified
+  (2,633,465,856 bytes, SHA-256
+  ba68a9a3d034f63bb786fe1a6ede4dd849edb49295a19b5c12df1a8382c3db10)
+  to ONETB Cemu Library and ONEFIVE Cemu Library; Downloads copy deleted
+  after verification. Cemu 2.6 headless on Dan mounted and loaded title
+  00050000-10180600 (US), ran 75 s with no crash. Library now 10 titles.
 
 ## Rocket League settings profile v1.1.2 (Dec 22, 2026)
 
